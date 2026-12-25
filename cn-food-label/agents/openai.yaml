@@ -1,0 +1,4 @@
+interface:
+  display_name: "进口食品中文标签审核"
+  short_description: "计算包装最大表面面积，核对橄榄油等预包装食品法规、营养表与印前文件"
+  default_prompt: "使用 $cn-food-label 审核中文标签，区分现行和待实施要求，给出可执行改稿意见。"
